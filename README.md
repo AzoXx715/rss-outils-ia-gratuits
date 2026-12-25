@@ -1,6 +1,6 @@
 # Flux RSS — Outils IA 100 % gratuits
 
-Flux RSS des nouveaux outils IA marqués « 100% free » sur [There's An AI For That](https://free.theresanaiforthat.com/), en français simple, mis à jour chaque jour.
+Flux RSS des nouveaux outils IA marqués « 100% free » sur [There's An AI For That](https://free.theresanaiforthat.com/), en français simple, mis à jour chaque jour. Chaque item pointe directement vers le site de l'outil ; la fiche source There's An AI For That est gardée dans la description.
 
 ## S'abonner
 
