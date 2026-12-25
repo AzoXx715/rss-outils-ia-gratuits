@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Outils IA 100 % gratuits — There's An AI For That</title>
+    <link>https://free.theresanaiforthat.com/</link>
+    <description>Nouveaux outils IA marqués « 100% free » sur There's An AI For That. Gratuit selon le site : toujours revérifier sur l'outil avant de payer quoi que ce soit.</description>
+    <language>fr</language>
+    <lastBuildDate>Fri, 25 Dec 2026 17:13:24 +0000</lastBuildDate>
+    <item>
+      <title>Lyric Remix Studio — 100 % gratuit</title>
+      <link>https://free.theresanaiforthat.com/ai/lyric-remix-studio/</link>
+      <description>Transforme une idée de chanson en morceau original avec pochette. Transcrit et traduit les paroles, crée une partition avec accords de guitare, et fonctionne dans le navigateur. Marqué « 100% free » sur There's An AI For That le 25 décembre 2026. Attention : la fiche parle aussi de crédits offerts au départ, donc à revérifier sur l'outil.</description>
+      <pubDate>Thu, 25 Dec 2026 01:49:18 GMT</pubDate>
+      <guid isPermaLink="false">taaft-lyric-remix-studio-2026-12-25</guid>
+    </item>
+    <item>
+      <title>Yuanbao — 100 % gratuit</title>
+      <link>https://free.theresanaiforthat.com/ai/yuanbao/</link>
+      <description>Assistant IA de Tencent : recherche, résumé, écriture, lecture de documents, image, voix et code. Marqué « 100% free » sur There's An AI For That le 24 décembre 2026, sans offre payante listée sur la fiche.</description>
+      <pubDate>Wed, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">taaft-yuanbao-2026-12-24</guid>
+    </item>
+    <item>
+      <title>Dstack — 100 % gratuit</title>
+      <link>https://free.theresanaiforthat.com/ai/dstack/</link>
+      <description>Outil open source pour développer et déployer des modèles d'IA (LLM) sur plusieurs clouds, en cherchant le meilleur prix et la disponibilité des GPU. Marqué « 100% free » sur There's An AI For That le 24 décembre 2026. Le cloud utilisé peut, lui, coûter de l'argent.</description>
+      <pubDate>Wed, 24 Dec 2026 11:35:05 GMT</pubDate>
+      <guid isPermaLink="false">taaft-dstack-2026-12-24</guid>
+    </item>
+  </channel>
+</rss>
