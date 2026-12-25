@@ -5,7 +5,7 @@
     <link>https://free.theresanaiforthat.com/</link>
     <description>Nouveaux outils IA marqués « 100% free » sur There's An AI For That. Gratuit selon le site : toujours revérifier sur l'outil avant de payer quoi que ce soit.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:22:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 17:36:22 +0000</lastBuildDate>
     <item>
       <title>Lyric Remix Studio</title>
       <link>https://lyricremixgemini.iacolsoft.com/</link>
@@ -29,6 +29,222 @@
       <category>100% gratuit</category>
       <pubDate>Wed, 24 Dec 2026 11:35:05 GMT</pubDate>
       <guid isPermaLink="false">taaft-dstack-2026-12-24</guid>
+    </item>
+    <item>
+      <title>Qwen Code</title>
+      <link>https://github.com/QwenLM/qwen-code</link>
+      <description>Agent de code open source d'Alibaba pour le terminal et les éditeurs : il lit et modifie de grosses bases de code et automatise des tâches de développement. Marqué « 100% free » sur There's An AI For That, mise à jour du 24 décembre 2026. Limite : il faut un compte Qwen ou une clé API d'un fournisseur de modèle. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/qwen-code/</description>
+      <category>100% gratuit</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-qwen-code-2026-12-24</guid>
+    </item>
+    <item>
+      <title>Local.ai</title>
+      <link>https://www.localai.app/</link>
+      <description>Teste des modèles d'IA en local sur ton ordinateur, sans carte graphique dédiée. Marqué « 100% free » sur There's An AI For That, mise à jour du 23 décembre 2026 ; application à installer, modèles à télécharger. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/localai/</description>
+      <category>100% gratuit</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-localai-2026-12-23</guid>
+    </item>
+    <item>
+      <title>BlueChatBox</title>
+      <link>https://bluechatbox.com/</link>
+      <description>Messagerie gratuite sans pub ni abonnement pour amis, famille et groupes, avec appels, traduction et messages Bluetooth à proximité sans signal, plus des assistants IA optionnels. Marqué « 100% free » sur There's An AI For That, publié le 22 décembre 2026. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/bluechatbox/</description>
+      <category>100% gratuit</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">taaft-bluechatbox-2026-12-22</guid>
+    </item>
+    <item>
+      <title>Google AI Studio</title>
+      <link>https://aistudio.google.com</link>
+      <description>Espace web de Google pour tester les modèles Gemini, régler les prompts et préparer une API. Marqué « 100% free » sur There's An AI For That, mise à jour du 22 décembre 2026. Limite : l'usage API au-delà du niveau gratuit est facturé à l'utilisation. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/google-ai-studio/</description>
+      <category>100% gratuit</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-google-ai-studio-2026-12-22</guid>
+    </item>
+    <item>
+      <title>Pana</title>
+      <link>https://www.heypana.ai</link>
+      <description>Assistant personnel qui travaille pour toi 24h/24 sur son propre ordinateur, dans tes applis connectées. Marqué « 100% free » sur There's An AI For That, mise à jour du 21 décembre 2026 ; limite honnête : gratuit pendant la bêta sur invitation, avec ton propre abonnement Claude ou ChatGPT. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/pana/</description>
+      <category>100% gratuit</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-pana-2026-12-21</guid>
+    </item>
+    <item>
+      <title>Jobbee</title>
+      <link>https://jobbee.io/</link>
+      <description>Adapte ton CV à chaque poste et montre les compétences qui te manquent pour le rôle visé. Marqué « 100% free » sur There's An AI For That, mise à jour du 17 décembre 2026 ; le CV adapté est envoyé par e-mail. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/jobbee/</description>
+      <category>100% gratuit</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-jobbee-2026-12-17</guid>
+    </item>
+    <item>
+      <title>Interweave</title>
+      <link>https://theinterweave.ai/</link>
+      <description>Espace de travail IA qui connecte agents, applications et personnes. Marqué « 100% free » sur There's An AI For That, publié le 17 décembre 2026. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/interweave/</description>
+      <category>100% gratuit</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-interweave-2026-12-17</guid>
+    </item>
+    <item>
+      <title>TaDaYoo AI Wishes Generator</title>
+      <link>https://tadayoo.com/wishes-generator/</link>
+      <description>Crée trois messages personnalisés pour un anniversaire, un mariage, un merci ou des excuses, avec le ton de ton choix. Marqué « 100% free » sur There's An AI For That, publié le 14 décembre 2026 ; limite honnête : premier message sans compte, ensuite un nouveau message par jour avec inscription gratuite. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/tadayoo-ai-wishes-generator/?fid=8627</description>
+      <category>100% gratuit</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-tadayoo-ai-wishes-generator-2026-12-14</guid>
+    </item>
+    <item>
+      <title>Reads.me</title>
+      <link>https://theresanaiforthat.com/ai/reads-me/?fid=8621</link>
+      <description>Raconte tes souvenirs à voix haute, l'outil les transforme en autobiographie écrite, en chapitres. Marqué « 100% free » sur There's An AI For That, publié le 13 décembre 2026 ; limite honnête : le livre imprimé final est à commander. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/reads-me/?fid=8621</description>
+      <category>100% gratuit</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-reads-me-2026-12-13</guid>
+    </item>
+    <item>
+      <title>Melon.surf</title>
+      <link>https://melon.surf/</link>
+      <description>Navigateur open source qui regroupe par projet les onglets, le code, le terminal et les agents IA dans des espaces séparés. Marqué « 100% free » sur There's An AI For That, publié le 13 décembre 2026. Limite : téléchargement pour Mac Apple silicon, et les agents utilisent votre compte Claude ou Codex. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/melon-surf/</description>
+      <category>100% gratuit</category>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-melon-surf-2026-12-13</guid>
+    </item>
+    <item>
+      <title>OfflaneAI</title>
+      <link>https://offlaneai.com/</link>
+      <description>Collection d'environ 50 outils IA gratuits qui tournent dans le navigateur sans envoi de fichiers : image, audio, vidéo, texte, documents et QR codes. Marqué « 100% free » sur There's An AI For That, publié le 9 décembre 2026 ; limite : premier téléchargement de modèle parfois lourd et navigateur récent recommandé. Source : fiche There's An AI For That https://free.theresanaiforthat.com/ai/offlaneai/</description>
+      <category>100% gratuit</category>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <guid isPermaLink="false">taaft-offlaneai-2026-12-09</guid>
+    </item>
+    <item>
+      <title>Collate</title>
+      <link>https://collate.one</link>
+      <description>Résumés illimités et discussion avec tes PDF, en privé et en local. Marqué « 100% free » sur There's An AI For That, mise à jour du 7 décembre 2026 ; limite honnête : des options cloud avec crédits sont mentionnées sur la fiche. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/ucollate/?ref=search&amp;term=Collective+bargaining+guidance</description>
+      <category>100% gratuit</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-collate-2026-12-07</guid>
+    </item>
+    <item>
+      <title>Huntli</title>
+      <link>https://huntli.app</link>
+      <description>Assistant shopping qui recherche des produits, compare les prix et alerte en cas de baisse. Marqué « 100% free » sur There's An AI For That, mise à jour du 5 décembre 2026 ; la recherche approfondie est en bêta pour les comptes connectés. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/huntli/?fid=7097</description>
+      <category>100% gratuit</category>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-huntli-2026-12-05</guid>
+    </item>
+    <item>
+      <title>Personal Color Finder by Metic</title>
+      <link>https://theresanaiforthat.com/ai/personal-color-finder-by-metic/?fid=8408&amp;ref=featured</link>
+      <description>Trouve ta saison de couleur depuis un selfie en environ 10 secondes, avec les couleurs de maquillage à porter ou à éviter. Marqué « 100% free » sur There's An AI For That, publié le 29 novembre 2026. Limite : les résultats orientent vers le catalogue Metic Beauty. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/personal-color-finder-by-metic/?fid=8408&amp;ref=featured</description>
+      <category>100% gratuit</category>
+      <pubDate>Sun, 29 Nov 2026 22:00:04 GMT</pubDate>
+      <guid isPermaLink="false">taaft-personal-color-finder-by-metic-2026-11-29</guid>
+    </item>
+    <item>
+      <title>Braintasia</title>
+      <link>https://www.braintasia.com</link>
+      <description>Reçois des faits vérifiés un par un, sur le sujet de ton choix, pour apprendre au quotidien. Marqué « 100% free » sur There's An AI For That, publié le 25 novembre 2026. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/braintasia/</description>
+      <category>100% gratuit</category>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-braintasia-2026-11-25</guid>
+    </item>
+    <item>
+      <title>DailyScope.ai</title>
+      <link>https://theresanaiforthat.com/ai/dailyscope-ai/?fid=3944</link>
+      <description>Analyse automatiquement les grandes tendances et thèmes de l'actualité mondiale. Marqué « 100% free » sur There's An AI For That, mise à jour du 23 novembre 2026. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/dailyscope-ai/?fid=3944</description>
+      <category>100% gratuit</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-dailyscope-ai-2026-11-23</guid>
+    </item>
+    <item>
+      <title>Athena</title>
+      <link>https://athenaos.net</link>
+      <description>Assistant de vie quotidienne : briefing du matin, objectifs, tâches et notes à partir de ce que tu lui confies. Marqué « 100% free » sur There's An AI For That, mise à jour du 18 novembre 2026 ; limite honnête : gratuit « tant que c'est petit », voix limitée à 40 minutes par jour d'après la fiche. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/athena-axyloris/?ref=featured&amp;v=13027846</description>
+      <category>100% gratuit</category>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-athena-2026-11-18</guid>
+    </item>
+    <item>
+      <title>DetectGPT</title>
+      <link>https://detectgpt.io</link>
+      <description>Vérifie si un texte semble écrit par une IA, avec un score et des reformulations phrase par phrase, sans compte. Marqué « 100% free » sur There's An AI For That, mise à jour du 5 novembre 2026 ; limite honnête : texte de 3 000 mots maximum, résultat indicatif. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/detectgpt/</description>
+      <category>100% gratuit</category>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-detectgpt-2026-11-05</guid>
+    </item>
+    <item>
+      <title>S-Roll</title>
+      <link>https://free.theresanaiforthat.com/ai/s-roll/</link>
+      <description>Transforme de longues vidéos en clips courts, avec sous-titres et recadrage vertical, directement sur ton Mac. Marqué « 100% free » sur There's An AI For That, publié le 18 octobre 2026. Limite : Mac Apple silicon avec macOS 26 ou plus récent uniquement. Source : fiche There's An AI For That https://free.theresanaiforthat.com/ai/s-roll/</description>
+      <category>100% gratuit</category>
+      <pubDate>Sun, 18 Oct 2026 10:00:02 GMT</pubDate>
+      <guid isPermaLink="false">taaft-s-roll-2026-10-18</guid>
+    </item>
+    <item>
+      <title>AI Promo Design</title>
+      <link>https://aipromodesign.com/</link>
+      <description>Crée par discussion un design prêt à imprimer pour t-shirts, sweats, casquettes ou mugs. Marqué « 100% free » sur There's An AI For That, publié le 8 octobre 2026. Limite : le design est gratuit, mais l'impression et la commande des produits sont payantes. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/ai-promo-design/?fid=7649</description>
+      <category>100% gratuit</category>
+      <pubDate>Thu, 08 Oct 2026 21:00:01 GMT</pubDate>
+      <guid isPermaLink="false">taaft-ai-promo-design-2026-10-08</guid>
+    </item>
+    <item>
+      <title>SynthID Detector</title>
+      <link>https://free.theresanaiforthat.com/ai/synthid-detector/</link>
+      <description>Vérifie si une image, une vidéo ou un audio contient un filigrane invisible SynthID. Marqué « 100% free » sur There's An AI For That, publié le 7 octobre 2026. Limite : ce n'est pas un détecteur IA général, et une connexion Google est requise. Source : fiche There's An AI For That https://free.theresanaiforthat.com/ai/synthid-detector/</description>
+      <category>100% gratuit</category>
+      <pubDate>Wed, 07 Oct 2026 16:21:15 GMT</pubDate>
+      <guid isPermaLink="false">taaft-synthid-detector-2026-10-07</guid>
+    </item>
+    <item>
+      <title>W-Agent</title>
+      <link>https://theresanaiforthat.com/ai/w-agent/</link>
+      <description>Enlève sous-titres, logos, filigranes et textes incrustés sur des vidéos et des images, dans le navigateur. Marqué « 100% free » sur There's An AI For That, publié le 27 août 2026. Limite : vidéos de 2 minutes maximum, et à utiliser seulement sur des contenus que tu as le droit de modifier. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/w-agent/</description>
+      <category>100% gratuit</category>
+      <pubDate>Thu, 27 Aug 2026 20:00:01 GMT</pubDate>
+      <guid isPermaLink="false">taaft-w-agent-2026-08-27</guid>
+    </item>
+    <item>
+      <title>Nathan Tailors AI Suit Generator</title>
+      <link>https://www.nathantailors.com</link>
+      <description>Décris le costume de tes rêves et l'IA le dessine en rendu gratuit. Marqué « 100% free » sur There's An AI For That, publié le 7 août 2026. Limite : le design est gratuit, mais faire fabriquer le costume est payant. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/nathan-tailors-ai-suit-generator/</description>
+      <category>100% gratuit</category>
+      <pubDate>Fri, 07 Aug 2026 09:00:01 GMT</pubDate>
+      <guid isPermaLink="false">taaft-nathan-tailors-ai-suit-generator-2026-08-07</guid>
+    </item>
+    <item>
+      <title>VizText</title>
+      <link>https://free.theresanaiforthat.com/ai/viztext/comment/636349/</link>
+      <description>Crée des diagrammes, cartes mentales et plannings depuis un texte simple, sans connaître Mermaid, avec export SVG ou PNG. Marqué « 100% free » sur There's An AI For That, publié le 31 juillet 2026. Limite : limite quotidienne par adresse IP. Source : fiche There's An AI For That https://free.theresanaiforthat.com/ai/viztext/comment/636349/</description>
+      <category>100% gratuit</category>
+      <pubDate>Fri, 31 Jul 2026 01:00:01 GMT</pubDate>
+      <guid isPermaLink="false">taaft-viztext-2026-07-31</guid>
+    </item>
+    <item>
+      <title>Convly AI Image-to-Prompt</title>
+      <link>https://jobs.theresanaiforthat.com/ai/convly-ai-image-to-prompt/comment/676835/edit/</link>
+      <description>Transforme une image en prompt détaillé prêt pour Midjourney, Stable Diffusion, DALL·E ou Flux, sans inscription. Marqué « 100% free » sur There's An AI For That, publié le 12 juillet 2026. Limite : 15 demandes par jour et par adresse IP, et le prompt exact d'origine ne peut pas être retrouvé. Source : fiche There's An AI For That https://jobs.theresanaiforthat.com/ai/convly-ai-image-to-prompt/comment/676835/edit/</description>
+      <category>100% gratuit</category>
+      <pubDate>Sun, 12 Jul 2026 01:00:02 GMT</pubDate>
+      <guid isPermaLink="false">taaft-convly-ai-image-to-prompt-2026-07-12</guid>
+    </item>
+    <item>
+      <title>OpenDeck</title>
+      <link>https://open-deck.org</link>
+      <description>Crée des présentations HTML animées, narrées et interactives, en open source. Marqué « 100% free » sur There's An AI For That, publié le 7 juillet 2026. Limite : la génération peut demander ton propre modèle IA, et la voix peut demander une clé ElevenLabs. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/opendeck/?fid=6231</description>
+      <category>100% gratuit</category>
+      <pubDate>Tue, 07 Jul 2026 12:00:01 GMT</pubDate>
+      <guid isPermaLink="false">taaft-opendeck-2026-07-07</guid>
+    </item>
+    <item>
+      <title>OmniTranscript</title>
+      <link>https://theresanaiforthat.com/ai/omnitranscript/?fid=6223</link>
+      <description>Transcrit une vidéo TikTok publique en texte avec les temps, exportable en TXT ou SRT, sans inscription. Marqué « 100% free » sur There's An AI For That, publié le 3 juillet 2026. Limite : vidéos publiques uniquement selon la fiche. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/omnitranscript/?fid=6223</description>
+      <category>100% gratuit</category>
+      <pubDate>Fri, 03 Jul 2026 01:00:02 GMT</pubDate>
+      <guid isPermaLink="false">taaft-omnitranscript-2026-07-03</guid>
     </item>
   </channel>
 </rss>
