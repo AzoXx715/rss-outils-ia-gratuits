@@ -5,7 +5,23 @@
     <link>https://free.theresanaiforthat.com/</link>
     <description>Nouveaux outils IA marqués « 100% free » sur There's An AI For That. Gratuit selon le site : toujours revérifier sur l'outil avant de payer quoi que ce soit.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:07:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:07:29 +0000</lastBuildDate>
+    <item>
+      <title>Codayak</title>
+      <link>https://www.technichelabs.com.au/</link>
+      <description>Atelier de code IA gratuit pour Windows, pensé pour .NET et C# à côté de Visual Studio : il écrit et corrige du code, lance la compilation et les tests, et montre les preuves que ça marche. Marqué « 100% free » sur There's An AI For That, mise à jour du 29 décembre 2026. Limite honnête : sans abonnement, mais il utilise tes propres clés API de modèles IA (ou des modèles locaux), qui peuvent coûter de l'argent chez le fournisseur. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/codayak/</description>
+      <category>100% gratuit</category>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">taaft-codayak-2026-12-29</guid>
+    </item>
+    <item>
+      <title>LibreChat</title>
+      <link>https://librechat.ai/</link>
+      <description>Plateforme de chat IA open source à héberger soi-même : tous tes modèles (OpenAI, Anthropic, Azure, AWS et d'autres) dans une seule interface, avec agents, recherche web et mémoire. Marqué « 100% free » sur There's An AI For That, mise à jour du 29 décembre 2026. Limite honnête : à installer et héberger toi-même, avec tes propres clés API, donc les modèles utilisés peuvent être facturés par leur fournisseur. Source : fiche There's An AI For That https://theresanaiforthat.com/ai/librechat/</description>
+      <category>100% gratuit</category>
+      <pubDate>Tue, 29 Dec 2026 12:22:11 +0000</pubDate>
+      <guid isPermaLink="false">taaft-librechat-2026-12-29</guid>
+    </item>
     <item>
       <title>Lyric Remix Studio</title>
       <link>https://lyricremixgemini.iacolsoft.com/</link>
